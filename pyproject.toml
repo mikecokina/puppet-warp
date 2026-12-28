@@ -47,14 +47,9 @@ Homepage = "https://github.com/mikecokina/puppet-warp"
 Repository = "https://github.com/mikecokina/puppet-warp"
 
 [tool.ruff]
-exclude = ["unittests"]
+exclude = ["unittests", "tests/**"]
 line-length = 120
 target-version = "py312"
-
-[tool.ruff]
-exclude = [
-  "tests/**",
-]
 
 [tool.ruff.lint]
 select = [
